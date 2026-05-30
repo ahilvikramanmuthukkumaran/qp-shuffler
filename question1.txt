@@ -1,5 +1,20 @@
-who is the pm of india?|a.modi|b.epstein|c.trump|d.putin|a
+who is the pm of india?
+1.modi
+2.epstein
+3.trump
+4.putin
+correct answer: 1
 
-who is the cm of tamilnadu?|a.stalin|b.vijay|c.seeman|d.eps|a
+who is the cm of tamilnadu?
+1.stalin
+2.vijay
+3.seeman
+4.eps
+correct answer: 1
 
-who is the president of india?|a.kim jong un|b.murmu|c.khameni|d.netanyahu|b
+who is the president of india?
+1.kim jong un
+2.murmu
+3.khameni
+4.netanyahu
+correct answer: 2
